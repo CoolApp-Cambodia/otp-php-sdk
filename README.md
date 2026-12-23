@@ -2,13 +2,17 @@
 
 CoolApp Co,.LTD. · [www.coolapp.com.kh](https://www.coolapp.com.kh) · [contact@coolapp.com.kh](mailto:contact@coolapp.com.kh)
 
-Requires PHP 8.2+, cURL and Composer. Run `composer install` here.
-To use this unpublished package from a sibling application, run there
+## Install from GitHub
+
+Requires PHP 8.2 or later, the PHP cURL extension, and Composer.
+Run these commands in your application's root directory to install the SDK from the `main` branch.
 
 ```sh
-composer config repositories.coolapp-otp path ../coolapp-otp-php-sdk
-composer require 'coolapp/otp-php-sdk:@dev'
+composer config repositories.coolapp-otp vcs https://github.com/CoolApp-Cambodia/otp-php-sdk
+composer require coolapp/otp-php-sdk:dev-main
 ```
+
+## Usage
 
 Create a Verify key with SEND_CHECK permissions in the portal. Set COOLAPP_KEY_ID,
 COOLAPP_SECRET on the backend. The client defaults to https://otp.coolapp.com.kh.
@@ -61,7 +65,7 @@ Malformed codes throw InvalidArgumentException. Keep six-digit codes as strings.
 
 ## Local OTP tester
 
-Run `php -S 127.0.0.1:8088 -t public` from the SDK directory after Composer installation.
+From a local clone of the SDK, run `composer install` and then `php -S 127.0.0.1:8088 -t public`.
 Open http://127.0.0.1:8088. The default API origin is https://otp.coolapp.com.kh.
 Set COOLAPP_URL before startup to override it. Only use trusted endpoints.
 
