@@ -1,0 +1,18 @@
+{
+    "name": "coolapp/otp-php-sdk",
+    "description": "Send and check OTPs through CoolApp Verify",
+    "homepage": "https://www.coolapp.com.kh",
+    "authors": [
+        {
+            "name": "CoolApp Co,.LTD.",
+            "email": "contact@coolapp.com.kh",
+            "homepage": "https://www.coolapp.com.kh"
+        }
+    ],
+    "support": {"email": "contact@coolapp.com.kh"},
+    "type": "library",
+    "license": "proprietary",
+    "require": {"php": ">=8.2", "ext-curl": "*"},
+    "autoload": {"psr-4": {"CoolApp\\Otp\\": "src/"}},
+    "scripts": {"test": "@php tests/integration.php"}
+}
