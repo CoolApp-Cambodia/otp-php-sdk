@@ -98,3 +98,6 @@ which collects issues for both SDKs, the REST API and the developer guide
 ([coolapp-cambodia.github.io/OTP-Guide](https://coolapp-cambodia.github.io/OTP-Guide/)).
 Never post a key secret, a real code or a customer's phone number. Report security
 problems by email to contact@coolapp.com.kh, not in an issue.
+
+CoolApp Support, 24 hours: [chat in CoolApp](https://me.coolapp.chat/#acc/iGmA9VKRRhqQKs4CML2_Sw) or call
+078 818 080 (+855 78 818 080).
