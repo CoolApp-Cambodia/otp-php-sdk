@@ -90,3 +90,11 @@ Credentials are checked by the API on the first request.
 
 Start over clears local state without canceling a pending API request.
 Keep this tool on loopback.
+
+## Help and issues
+
+Questions and bug reports: [open an issue in OTP-Guide](https://github.com/CoolApp-Cambodia/OTP-Guide/issues/new/choose),
+which collects issues for both SDKs, the REST API and the developer guide
+([coolapp-cambodia.github.io/OTP-Guide](https://coolapp-cambodia.github.io/OTP-Guide/)).
+Never post a key secret, a real code or a customer's phone number. Report security
+problems by email to contact@coolapp.com.kh, not in an issue.
