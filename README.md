@@ -2,15 +2,24 @@
 
 CoolApp Co,.LTD. · [www.coolapp.com.kh](https://www.coolapp.com.kh) · [contact@coolapp.com.kh](mailto:contact@coolapp.com.kh)
 
-## Install from GitHub
+## Install
 
 Requires PHP 8.2 or later, the PHP cURL extension, and Composer.
-Run these commands in your application's root directory to install the SDK from the `main` branch.
+Run this in your application's root directory:
 
 ```sh
-composer config repositories.coolapp-otp vcs https://github.com/CoolApp-Cambodia/otp-php-sdk
-composer require coolapp/otp-php-sdk:dev-main
+composer require coolapp/otp-php-sdk
 ```
+
+The package is published on [Packagist](https://packagist.org/packages/coolapp/otp-php-sdk)
+from tagged [releases](https://github.com/CoolApp-Cambodia/otp-php-sdk/releases).
+To try unreleased changes, use `composer require coolapp/otp-php-sdk:dev-main`.
+
+## Release
+
+Push a tag such as `v0.1.0`. GitHub Actions validates the package and creates a
+GitHub release, and Packagist publishes the tag as version 0.1.0. Installed packages
+leave out `tests/` and `public/`, so clone the repository to use the local tester.
 
 ## Usage
 
